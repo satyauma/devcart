@@ -1,0 +1,68 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DockerCart - Online Shopping</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>DockerCart</h1>
+    <nav>
+        <a href="#">Home</a>
+        <a href="#products">Products</a>
+        <a href="#contact">Contact</a>
+    </nav>
+    <div class="cart">🛒 Cart: <span id="cart-count">0</span></div>
+</header>
+
+<section class="hero">
+    <h2>Welcome to DockerCart</h2>
+    <p>Everything you need, at the best prices!</p>
+    <a href="#products" class="shop-btn">Shop Now</a>
+</section>
+
+<section id="products">
+    <h2>Our Products</h2>
+
+    <div class="products">
+        <div class="product">
+            <div class="product-image">🎧</div>
+            <h3>Headphones</h3>
+            <p>₹1,499</p>
+            <button onclick="addToCart()">Add to Cart</button>
+        </div>
+
+        <div class="product">
+            <div class="product-image">⌚</div>
+            <h3>Smart Watch</h3>
+            <p>₹2,499</p>
+            <button onclick="addToCart()">Add to Cart</button>
+        </div>
+
+        <div class="product">
+            <div class="product-image">📱</div>
+            <h3>Smart Phone</h3>
+            <p>₹14,999</p>
+            <button onclick="addToCart()">Add to Cart</button>
+        </div>
+
+        <div class="product">
+            <div class="product-image">💻</div>
+            <h3>Laptop</h3>
+            <p>₹45,999</p>
+            <button onclick="addToCart()">Add to Cart</button>
+        </div>
+    </div>
+</section>
+
+<footer id="contact">
+    <p>© 2026 DockerCart | Docker Practice Project</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
